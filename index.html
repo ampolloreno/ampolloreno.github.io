@@ -6,6 +6,15 @@
   <title>Anthony Polloreno, Ph.D.</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+  main.section {max-width: 730px; padding: clamp(20px, 4vw, 44px); line-height: 1.6;}
+  main .intro {font-size: 1.25rem; line-height: 1.45; margin-top: 0;}
+  main h2 {font-size: 1.25rem; line-height: 1.3; margin: 1.55em 0 .4em;}
+  main p {margin: .45em 0 .9em;}
+  main hr {border: 0; border-top: 1px solid var(--muted); margin: 1.7em 0 1em;}
+  main p:last-child {margin-bottom: 0;}
+  @media(max-width: 480px){.header {padding-top:48px;} main.section {margin:12px;}}
+  </style>
 </head>
 
 <body>
@@ -28,46 +37,18 @@
     <a href="posts.html">Posts</a>
   </div>
 
-  <div class="section">
-    <p>
-      I study how physical and computational systems process information, and build systems for large-scale learning.
-      I'm currently at Apple, working on Foundation Model pretraining infrastructure.
-    </p>
+  <main class="section">
+    <p class="intro">I'm a physicist and engineer interested in the fundamental limits of information processing and in building systems that approach those limits.</p>
 
     <h2>Research interests</h2>
-    <ul>
-      <li>
-        <p><strong>Quantum information and communication.</strong> Compression, information-theoretic limits,
-        and the resources needed to encode and transmit quantum information.</p>
-      </li>
-      <li>
-        <p><strong>Learning in physical systems.</strong> How noise, dynamics, and architecture determine
-        what a system can learn, represent, and predict.</p>
-      </li>
-      <li>
-        <p><strong>Quantum characterization and sensing.</strong> Understanding computational errors,
-        benchmarking quantum devices, and identifying fundamental limits to sensing.</p>
-      </li>
-    </ul>
+    <p>My research spans quantum information theory, sensing, and machine learning. I study how the resources required to acquire or communicate information depend on the physical system and the task. Recent work focuses on <a href="https://arxiv.org/abs/2612.29297">energy constraints in quantum sensing</a>, <a href="https://arxiv.org/abs/2611.33129">quantum source compression</a>, and <a href="https://arxiv.org/abs/2612.27660">communication with multiple receivers</a>.</p>
+    <p>I'm also interested in how the dynamics of a physical system shape its computational capabilities. My work on <a href="https://arxiv.org/abs/2601.07257">noisy learning systems</a> studies how much of a system's behavior can be predicted from its input history and how much arises from internal fluctuations.</p>
 
     <h2>Engineering interests</h2>
-    <ul>
-      <li>
-        <p><strong>Efficient model training.</strong> Optimization methods, custom kernels, sparsity,
-        and algorithms that make effective use of accelerator hardware.</p>
-      </li>
-      <li>
-        <p><strong>Distributed systems for AI.</strong> Parallelism, data movement, communication scheduling,
-        and reliable training across large accelerator clusters.</p>
-      </li>
-      <li>
-        <p><strong>Tools for performance and experimentation.</strong> Profiling, automated tuning,
-        and infrastructure that makes experiments easier to run, measure, and reproduce.</p>
-      </li>
-    </ul>
+    <p>At Apple, I build infrastructure for pretraining foundation models. I work on accelerator kernels, parallelism, and communication across large clusters. I'm particularly interested in how <a href="https://arxiv.org/abs/2505.02222">optimization algorithms</a> and hardware constraints jointly determine the cost of training a model.</p>
     <hr>
-    <p>Read my <a href="papers.html">papers</a> and <a href="posts.html">posts</a> for more on these topics.</p>
-  </div>
+    <p><a href="papers.html">All papers</a> &nbsp;·&nbsp; <a href="posts.html">Posts</a></p>
+  </main>
 
   <script>
     function toggleTheme() {
